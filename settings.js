@@ -1,7 +1,7 @@
 const settings = {
     "minecraft_version": "1.20.1", // or specific version like "1.21.6"
     "host": "testoviyronya.aternos.me", // or "localhost", "your.ip.address.here"
-    "port": -1, // set to -1 to automatically scan for open ports
+    "port": 61374, // set to -1 to automatically scan for open ports
     "auth": "offline", // or "microsoft"
 
     // the mindserver manages all agents and hosts the UI
